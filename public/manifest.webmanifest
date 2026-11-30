@@ -1,0 +1,10 @@
+{
+  "name": "Verifiable Credential Wallet",
+  "short_name": "Credential Wallet",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#123c70",
+  "description": "Secure demo wallet for simulated identity credentials.",
+  "icons": []
+}
