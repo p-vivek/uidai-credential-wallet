@@ -23,7 +23,7 @@ npm run preview
 Service Worker registration is enabled in production builds. Preview over localhost to test it.
 
 ## Publish on GitHub Pages
-Pushing to `main` runs `.github/workflows/deploy.yml`, which tests and builds the app before deploying it. The production build uses the repository subpath and bundled synthetic credentials because GitHub Pages does not provide the development API server. Enable GitHub Pages with **Settings → Pages → Build and deployment → GitHub Actions** if it is not already enabled.
+Pushing to `main` runs `.github/workflows/deploy.yml`, which tests and builds the app before deploying it. The production build uses the repository subpath and bundled synthetic credentials because GitHub Pages does not provide the development API server. Once deployed, the site is available at `https://p-vivek.github.io/uidai-credential-wallet/`. Enable GitHub Pages with **Settings → Pages → Build and deployment → GitHub Actions** if it is not already enabled.
 
 ## Tests
 ```bash
