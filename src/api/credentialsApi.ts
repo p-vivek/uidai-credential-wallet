@@ -7,11 +7,12 @@ export async function getCredentials(): Promise<Credential[]> {
     throw new Error('Unable to load credentials. Please try again.');
   }
 
-  if (new URL(document.baseURI).pathname !== '/') {
+  const basePath = new URL(document.baseURI).pathname;
+  if (basePath !== '/') {
     return mockCredentials;
   }
 
-  const response = await fetch('/api/credentials', { method: 'GET' });
+  const response = await fetch(`${basePath}api/credentials`, { method: 'GET' });
   if (!response.ok) {
     throw new Error(`Credential API returned ${response.status}`);
   }
